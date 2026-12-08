@@ -414,7 +414,7 @@ class Email
             return $that->_response_output("VALIDATION_ERROR", "spam");
         }
 
-        $extra = array_merge($extra, $request);
+        $extra = array_merge($request, $extra);
 
         $valid = $that->validate($param, $extra);
 
